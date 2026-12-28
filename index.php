@@ -31,6 +31,12 @@ $workshops = getWorkshops();
  <?php endforeach; ?>
  </tbody>
  </table>
+
+    <!-- === TAMPAL BARIS INI TEPAT DI BAWAH </table> === -->
+    <p class="fw-bold mt-3">Jumlah Yuran: <?= formatRinggit(totalFee($workshops)) ?></p>
+
+</div>
+
  </div>
  </main>
 </body>
